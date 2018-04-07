@@ -2,18 +2,18 @@
 Logistic Regression is the predictive analysis of the data to explain the relationship between one dependent binary variable and one or more nominal, ordinal independent variables. The assignment is to display the Logistic Regression results and graphs to be plotted in Tensor Board.    
 ## Objective  
 The main aim of the lab work is to create an exposure to Deep Learning concepts.  
-	Implement Logistic using new dataset   
-	Show the workflow graph in tensor board  
-	Change the hyperparameter and comparing the results.   
+* 	Implement Logistic using new dataset   
+* 	Show the workflow graph in tensor board  
+* 	Change the hyperparameter and comparing the results.   
 ## Approach  
 Logistic Regression can be obtained by using the same approach as Linear Regression used in Class Lecture.
 As dataset used is very large, to accommodate the batch size data points the place holder dimensions of X and Y variables are changed.   
 ## Parameters   
-Parameters set in the assignment are listed below:  
-Learning Rate = 0.01 & 0.1  
-Number of Training Epochs used = 30   
-Size of the batch = 90   
-Displaying step = 1   
+Parameters set in the assignment are listed below:
+Learning Rate = 0.001/0.01/0.1  
+Number of Training Epochs used = 150/100/50   
+Size of the batch = 10000/1000/100  
+Displaying step = 10   
 ## Workflow   
 The workflow of Logistic Regression on a Model performed on MNIST Dataset is shown in Tensor Board. 
 
