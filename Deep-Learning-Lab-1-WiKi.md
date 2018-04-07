@@ -36,25 +36,20 @@ For executing the tasks given in the lab assignment, advanced version of Python 
 
 ## Evaluation & Discussion   
 The code snippets are provided evaluating the logistic regression performed on MNIST dataset. 
-Firstly, tensor flow needs to be imported into the work space. The other import statements suppress the warnings raised while running tensor flow in unfavorable OS systems.
-
-To read the data from datasets ‘input_data’ needs to be imported form tensor flow tutorials.
-
-
-Now parameters are defined to define the model required for calculating the accuracy of the dataset. Learning rate, number of epochs, training batch size, displaying epoch size are the parameters set for the model.
-
-To display the output graph in Tensor Board, x and y variables are set with place holders for up to 784 data points and classifying 10 classes (0-9 digits).
-
-In the model, ‘Weights’ and ‘Bias’ are set as variable values which changes according to the data points taken from the set. The range is within the placeholder limits. 
-
+Firstly, tensor flow needs to be imported into the work space. The other import statements suppress the warnings raised while running tensor flow in unfavorable OS systems.   
+![](https://github.com/SSDeepthiKatta/Deep-Learning/blob/master/DL_Lab1/Documentation/Screenshots/codesnippets/1.PNG)   
+To read the data from datasets ‘input_data’ needs to be imported form tensor flow tutorials.   
+Now parameters are defined to define the model required for calculating the accuracy of the dataset. Learning rate, number of epochs, training batch size, displaying epoch size are the parameters set for the model.    
+![](https://github.com/SSDeepthiKatta/Deep-Learning/blob/master/DL_Lab1/Documentation/Screenshots/codesnippets/2.PNG)    
+To display the output graph in Tensor Board, x and y variables are set with place holders for up to 784 data points and classifying 10 classes (0-9 digits).    
+In the model, ‘Weights’ and ‘Bias’ are set as variable values which changes according to the data points taken from the set. The range is within the placeholder limits.    
+![](https://github.com/SSDeepthiKatta/Deep-Learning/blob/master/DL_Lab1/Documentation/Screenshots/codesnippets/3.PNG)   
 A prediction model is constructed using softmax. Cross entropy is used in reducing the mean error. An optimizer for Gradient Descent is used to reduce the error as much as possible which increases the accuracy of the model.
-
-
+![](https://github.com/SSDeepthiKatta/Deep-Learning/blob/master/DL_Lab1/Documentation/Screenshots/codesnippets/4.PNG)    
 The dataset is trained iteratively within the session time for the number of epochs given specified during the parameters initialization.
-
+![](https://github.com/SSDeepthiKatta/Deep-Learning/blob/master/DL_Lab1/Documentation/Screenshots/codesnippets/5.PNG)   
 A prediction correction is obtained comparing the predicted value and the y variable taken from the dataset. The accuracy is calculated by taking reduced mean between them.
-
-
+![](https://github.com/SSDeepthiKatta/Deep-Learning/blob/master/DL_Lab1/Documentation/Screenshots/codesnippets/6.PNG)   
 ## Results  
 **Case 1:**  
 **Changing Learning Rate**   
