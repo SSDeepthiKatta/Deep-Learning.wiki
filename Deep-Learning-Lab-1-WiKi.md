@@ -22,7 +22,8 @@ Number of Training Epochs used = 150/100/50
 Size of the batch = 10000/1000/100  
 Displaying step = 10   
 ## Workflow   
-The workflow of Logistic Regression on a Model performed on MNIST Dataset is shown in Tensor Board. 
+The workflow of Logistic Regression on a Model performed on MNIST Dataset is shown in Tensor Board.    
+![](https://github.com/SSDeepthiKatta/Deep-Learning/blob/master/DL_Lab1/Documentation/Screenshots/codesnippets/tensor%20graph.png)    
 
 ## Dataset    
 The dataset used is MNIST Dataset.   
@@ -36,52 +37,70 @@ For executing the tasks given in the lab assignment, advanced version of Python 
 
 ## Evaluation & Discussion   
 The code snippets are provided evaluating the logistic regression performed on MNIST dataset. 
-Firstly, tensor flow needs to be imported into the work space. The other import statements suppress the warnings raised while running tensor flow in unfavorable OS systems.   
-![](https://github.com/SSDeepthiKatta/Deep-Learning/blob/master/DL_Lab1/Documentation/Screenshots/codesnippets/1.PNG)   
-To read the data from datasets ‘input_data’ needs to be imported form tensor flow tutorials.   
+Firstly, tensor flow needs to be imported into the work space. The other import statements suppress the warnings raised while running tensor flow in unfavorable OS systems.To read the data from datasets ‘input_data’ needs to be imported form tensor flow tutorials.       
+![](https://github.com/SSDeepthiKatta/Deep-Learning/blob/master/DL_Lab1/Documentation/Screenshots/codesnippets/1.PNG)     
+   
 Now parameters are defined to define the model required for calculating the accuracy of the dataset. Learning rate, number of epochs, training batch size, displaying epoch size are the parameters set for the model.    
+   
 ![](https://github.com/SSDeepthiKatta/Deep-Learning/blob/master/DL_Lab1/Documentation/Screenshots/codesnippets/2.PNG)    
+   
 To display the output graph in Tensor Board, x and y variables are set with place holders for up to 784 data points and classifying 10 classes (0-9 digits).    
 In the model, ‘Weights’ and ‘Bias’ are set as variable values which changes according to the data points taken from the set. The range is within the placeholder limits.    
+   
 ![](https://github.com/SSDeepthiKatta/Deep-Learning/blob/master/DL_Lab1/Documentation/Screenshots/codesnippets/3.PNG)   
+   
 A prediction model is constructed using softmax. Cross entropy is used in reducing the mean error. An optimizer for Gradient Descent is used to reduce the error as much as possible which increases the accuracy of the model.
+   
 ![](https://github.com/SSDeepthiKatta/Deep-Learning/blob/master/DL_Lab1/Documentation/Screenshots/codesnippets/4.PNG)    
+   
 The dataset is trained iteratively within the session time for the number of epochs given specified during the parameters initialization.
+   
 ![](https://github.com/SSDeepthiKatta/Deep-Learning/blob/master/DL_Lab1/Documentation/Screenshots/codesnippets/5.PNG)   
+   
 A prediction correction is obtained comparing the predicted value and the y variable taken from the dataset. The accuracy is calculated by taking reduced mean between them.
+   
 ![](https://github.com/SSDeepthiKatta/Deep-Learning/blob/master/DL_Lab1/Documentation/Screenshots/codesnippets/6.PNG)   
+  
 ## Results  
 **Case 1:**  
 **Changing Learning Rate**   
 Logistic Regression of the MNIST Dataset considering parameters below   
 Training Epochs = 150; Batch size = 10000; constant display size
 Learning Rate= 1
- 
+![](https://github.com/SSDeepthiKatta/Deep-Learning/blob/master/DL_Lab1/Documentation/Screenshots/results/lr1.png)    
+   
 Learning Rate = 0.1
- 
+![](https://github.com/SSDeepthiKatta/Deep-Learning/blob/master/DL_Lab1/Documentation/Screenshots/results/lr0.1.png)   
+   
 Learning Rate = 0.01
+![](https://github.com/SSDeepthiKatta/Deep-Learning/blob/master/DL_Lab1/Documentation/Screenshots/results/lr0.01.png)   
  
-
 **Case 2:**  
 **Changing Batch Size**    
 Logistic Regression of the MNIST Dataset considering parameters below   
 Training Epochs = 150; Learning Rate = 0.01; constant display size   
-Batch Size = 10000
+Batch Size = 10000   
+![](https://github.com/SSDeepthiKatta/Deep-Learning/blob/master/DL_Lab1/Documentation/Screenshots/results/10k.png)   
+   
  
 Batch size = 1000
- 
-
+![](https://github.com/SSDeepthiKatta/Deep-Learning/blob/master/DL_Lab1/Documentation/Screenshots/results/1k.png)    
+   
 Batch size = 100
+![](https://github.com/SSDeepthiKatta/Deep-Learning/blob/master/DL_Lab1/Documentation/Screenshots/results/0.1k.png)    
  
 **Case 3:**   
 **Changing Epoch Size**  
 Logistic Regression of the MNIST Dataset considering parameters below  
 Learning Rate = 0.01; constant display size; Batch Size = 10000  
 Epochs = 150
-  
+![](https://github.com/SSDeepthiKatta/Deep-Learning/blob/master/DL_Lab1/Documentation/Screenshots/results/150.png)    
+   
 Epochs = 100
- 
+![](https://github.com/SSDeepthiKatta/Deep-Learning/blob/master/DL_Lab1/Documentation/Screenshots/results/100.png)    
+   
 Epochs = 50
+![](https://github.com/SSDeepthiKatta/Deep-Learning/blob/master/DL_Lab1/Documentation/Screenshots/results/50.png)    
  
 ## Conclusion  
 After performing Logistic Regression on MNIST Dataset, by changing hyper parameters the following conclusions are drawn from the results:   
