@@ -1,0 +1,131 @@
+Introduction
+Logistic Regression is the predictive analysis of the data to explain the relationship between one dependent binary variable and one or more nominal, ordinal independent variables. The assignment is to display the Logistic Regression results and graphs to be plotted in Tensor Board.
+Objective
+The main aim of the lab work is to create an exposure to Deep Learning concepts.
+	Implement Logistic using new dataset 
+	Show the workflow graph in tensor board
+	Change the hyperparameter and comparing the results.
+Approach
+Logistic Regression can be obtained by using the same approach as Linear Regression used in Class Lecture.
+As dataset used is very large, to accommodate the batch size data points the place holder dimensions of X and Y variables are changed.
+Parameters
+Parameters set in the assignment are listed below:
+Learning Rate = 0.01 & 0.1
+Number of Training Epochs used = 30
+Size of the batch = 90
+Displaying step = 1
+
+
+
+
+
+
+
+
+
+
+Workflow
+The workflow of Logistic Regression on a Model performed on MNIST Dataset is shown in Tensor Board. 
+ 
+
+Dataset
+The dataset used is MNIST Dataset.
+MNIST: Mixed National Institute of Standards and Technology Database. 
+-	This is probably one of the most popular databases used for training various image processing systems. 
+-	It is the database of handwritten digits.
+-	Each image is 28 x 28 pixels, flatten to be a 1D tensor of size 784. Each comes with a label. 
+-	For example, images on the first row is labeled as 0, the second as 1 and so on.
+ 
+
+Configuration
+For executing the tasks given in the lab assignment, advanced version of Python 3.6.4 is used and the code is built in PYCHARM Software.
+
+Evaluation & Discussion
+The code snippets are provided evaluating the logistic regression performed on MNIST dataset. 
+Firstly, tensor flow needs to be imported into the work space. The other import statements suppress the warnings raised while running tensor flow in unfavorable OS systems.
+
+To read the data from datasets ‘input_data’ needs to be imported form tensor flow tutorials.
+
+
+Now parameters are defined to define the model required for calculating the accuracy of the dataset. Learning rate, number of epochs, training batch size, displaying epoch size are the parameters set for the model.
+
+To display the output graph in Tensor Board, x and y variables are set with place holders for up to 784 data points and classifying 10 classes (0-9 digits).
+
+In the model, ‘Weights’ and ‘Bias’ are set as variable values which changes according to the data points taken from the set. The range is within the placeholder limits. 
+
+A prediction model is constructed using softmax. Cross entropy is used in reducing the mean error. An optimizer for Gradient Descent is used to reduce the error as much as possible which increases the accuracy of the model.
+
+
+The dataset is trained iteratively within the session time for the number of epochs given specified during the parameters initialization.
+
+A prediction correction is obtained comparing the predicted value and the y variable taken from the dataset. The accuracy is calculated by taking reduced mean between them.
+
+
+Results
+Case 1: 
+Changing Learning Rate
+Logistic Regression of the MNIST Dataset considering parameters below
+Training Epochs = 150; Batch size = 10000; constant display size
+Learning Rate= 1
+ 
+Learning Rate = 0.1
+ 
+Learning Rate = 0.01
+ 
+
+Case 2: 
+Changing Batch Size
+Logistic Regression of the MNIST Dataset considering parameters below
+Training Epochs = 150; Learning Rate = 0.01; constant display size
+Batch Size = 10000
+ 
+Batch size = 1000
+ 
+
+Batch size = 100
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Case 3: 
+Changing Epoch Size
+Logistic Regression of the MNIST Dataset considering parameters below
+Learning Rate = 0.01; constant display size; Batch Size = 10000
+Epochs = 150
+ 
+
+
+
+
+
+
+
+
+
+
+Epochs = 100
+ 
+Epochs = 50
+ 
+
+
+Conclusion
+After performing Logistic Regression on MNIST Dataset, by changing hyper parameters the following conclusions are drawn from the results:
+•	With constant batch size and epoch number, as the learning rate increases the accuracy of the model increases.
+•	With constant learning rate and epoch number, as the batch size increases the accuracy of the model decreases.
+•	With constant learning rate and batch size, as the epoch number increases accuracy of the model increases and then decreases.
