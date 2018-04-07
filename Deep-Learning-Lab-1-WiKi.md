@@ -6,8 +6,15 @@ The main aim of the lab work is to create an exposure to Deep Learning concepts.
 * 	Show the workflow graph in tensor board  
 * 	Change the hyperparameter and comparing the results.   
 ## Approach  
-Logistic Regression can be obtained by using the same approach as Linear Regression used in Class Lecture.
-As dataset used is very large, to accommodate the batch size data points the place holder dimensions of X and Y variables are changed.   
+The approach for the assignment can be defined as simple steps given below:
+-	Importing Data from Dataset
+-	Assigning X and Y Placeholders
+-	Variable Weights and Bias Collection
+-	Construction of prediction model
+-	Optimize model for less errors
+-	Train model for the training data
+-	Compare the prediction and actual model variables
+-	Compute the accuracy of the model     
 ## Parameters   
 Parameters set in the assignment are listed below:
 Learning Rate = 0.001/0.01/0.1  
