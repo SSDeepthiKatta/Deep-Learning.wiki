@@ -106,4 +106,4 @@ Epochs = 50
 After performing Logistic Regression on MNIST Dataset, by changing hyper parameters the following conclusions are drawn from the results:   
 •	With constant batch size and epoch number, as the learning rate increases the accuracy of the model increases.   
 •	With constant learning rate and epoch number, as the batch size increases the accuracy of the model decreases.  
-•	With constant learning rate and batch size, as the epoch number increases accuracy of the model increases and then decreases.
+•	With constant learning rate and batch size, as the epoch number increases accuracy of the model increases.
