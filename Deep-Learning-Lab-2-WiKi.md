@@ -36,6 +36,7 @@ NUM_EPOCHS=200
 NUM_FILTERS=128   
 ## Workflow  
 The workflow for the text classification of Convolution neural networks performed on Customer Finance Complaints Dataset is shown in Tensor Board.     
+   
 ![](https://github.com/SSDeepthiKatta/Deep-Learning/blob/master/DL_LAB2/Documentation/Results/tensor%20board.png)   
   
 ## Dataset  
