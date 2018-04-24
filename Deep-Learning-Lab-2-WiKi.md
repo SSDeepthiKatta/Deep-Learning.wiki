@@ -1,16 +1,17 @@
 ## Introduction  
 
 Text classification is the classification of text documents into certain categories using machine learning to automate the tasks which makes whole process fast and efficient. The CNN model i.e.; convolution neural networks gives good classification performance and also establishes a standard baseline for the new text architectures.   
-## Objective   
+
+## Objective     
 The objective behind the lab assignment is to create exposure to machine learning concepts listed below:
-•	Text classification 
-•	Convolution Neural Networks
-•	Generating work flow graph in Tensor Board.
+•	Text classification    
+•	Convolution Neural Networks   
+•	Generating work flow graph in Tensor Board.   
 •	Changing random hyper parameters like learning rate to observe the results.   
 ## Approach  
 The approach for the assignment can be defined as simple steps given below:
--	Importing Data from Data set
--	Assigning X and Y Placeholders
+-	Importing Data from Data set   
+-	Assigning X and Y Placeholders  
 -	Variable Weights and Bias Collection
 -	Construction of prediction model
 -	Optimize model for less errors
@@ -40,8 +41,9 @@ The workflow for the text classification of Convolution neural networks performe
 The dataset used is Kaggle Consumer Finance Complaint Dataset.   
 The dataset contains of complaints given by everyone represented in rows.   
 The CSV file contains 17 columns listing the reasons for the complaints from about 5 lakh customers to the Financial sector.   
-The figure below shows the preview of the dataset obtained from the website.   
-  
+The figure below shows the preview of the dataset obtained from the website.     
+![](https://github.com/SSDeepthiKatta/Deep-Learning/blob/master/DL_LAB2/Documentation/cfc%20dataset.PNG)   
+
 ## Configuration   
 For executing the tasks given in the lab assignment, advanced version of Python 3.6.4 is used and the code is built in PYCHARM Software.   
   
