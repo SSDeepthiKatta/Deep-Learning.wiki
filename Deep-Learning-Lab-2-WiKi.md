@@ -20,7 +20,7 @@ The approach for the assignment can be defined as simple steps given below:
 -	Compute the accuracy of the model
 -	Change hyper parameters to get the results   
 ## Parameters   
-Below are the parameters set for the assignment:
+Below are the parameters set for the assignment:   
 ALLOW_SOFT_PLACEMENT=True  
 BATCH_SIZE=64  
 CHECKPOINT_EVERY=100   
