@@ -47,14 +47,14 @@ For executing the tasks given in the lab assignment, advanced version of Python 
   
 ## Evaluation & Discussion  
 The code snippets are provided below evaluating the performance of text classification on Kaggle Consumer Finance Complaint Dataset.   
-** cnn.py **
+**cnn.py**
 CNN model class is created which defines the training model for the text classification. The model is set by initializing input X & Y using place holders. 
 ![](https://github.com/SSDeepthiKatta/Deep-Learning/blob/master/DL_LAB2/Documentation/Code%20Snippets/cnn_1.PNG)   
 A convolution maxpool layer is created for each filter size. Non linearity is applied after the layer is described in the model.   
 ![](https://github.com/SSDeepthiKatta/Deep-Learning/blob/master/DL_LAB2/Documentation/Code%20Snippets/cnn_2.PNG)    
 Combining all the filters, final predictions are made. Cross-entropy loss is created by taking the difference of actual values and predicted values. Accuracy is calculated using the argmax of all values.   
 ![](https://github.com/SSDeepthiKatta/Deep-Learning/blob/master/DL_LAB2/Documentation/Code%20Snippets/cnn_3.PNG)   
-** train.py **   
+**train.py**   
 The import statements are given and defining the parameters using flags Definition.   
 ![](https://github.com/SSDeepthiKatta/Deep-Learning/blob/master/DL_LAB2/Documentation/Code%20Snippets/train_1.PNG)   
    
@@ -78,40 +78,37 @@ Batches are generated for every 100 steps, evaluating at each checkpoint and sto
 Changing the Hyper Parameter Learning Rate i.e; sample percentage in this code gives the results of accuracy and loss of the text classification.
 
 Sample Percentage: 0.1
-Loading data starts with setting the vocabulary data followed by loss and accuracy at each step.
- 
-Evaluation report is stored at each step generating the average of loss and accuracy at 100th step.
-
- 
+Loading data starts with setting the vocabulary data followed by loss and accuracy at each step.   
+![](https://github.com/SSDeepthiKatta/Deep-Learning/blob/master/DL_LAB2/Documentation/Results/lr%200.1(1).png)   
+Evaluation report is stored at each step generating the average of loss and accuracy at 100th step.   
+![](https://github.com/SSDeepthiKatta/Deep-Learning/blob/master/DL_LAB2/Documentation/Results/lr0.1(2).png)   
+  
 The accuracy for sample percentage = 0.1 for 1000 steps is given below:
- 
+![](https://github.com/SSDeepthiKatta/Deep-Learning/blob/master/DL_LAB2/Documentation/Results/0.1acc.png)   
+The average accuracy at each 100th step is given below:   
+![](https://github.com/SSDeepthiKatta/Deep-Learning/blob/master/DL_LAB2/Documentation/Results/0.1acc-2.png)   
 
-The average accuracy at each 100th step is given below:
- 
-The loss for sample percentage = 0.1 for 1000 steps is given below:
- 
+The loss for sample percentage = 0.1 for 1000 steps is given below:  
+![](https://github.com/SSDeepthiKatta/Deep-Learning/blob/master/DL_LAB2/Documentation/Results/0.1loss.png)   
+The average loss at each step 100th step is below:  
+![](https://github.com/SSDeepthiKatta/Deep-Learning/blob/master/DL_LAB2/Documentation/Results/0.1loss-2.png)    
 
-
-The average loss at each step 100th step is below:
- 
- 
 Sample Percentage = 0.01
-Loading data starts with setting the vocabulary data followed by loss and accuracy at each step.
- 
-Evaluation report is stored at each step generating the average of loss and accuracy at 100th step.
- 
-The accuracy for sample percentage = 0.01 for 1000 steps is given below:
- 
+Loading data starts with setting the vocabulary data followed by loss and accuracy at each step.   
+![](https://github.com/SSDeepthiKatta/Deep-Learning/blob/master/DL_LAB2/Documentation/Results/lr%3D0.01/lr0.01(1).png)   
+Evaluation report is stored at each step generating the average of loss and accuracy at 100th step.   
+![](https://github.com/SSDeepthiKatta/Deep-Learning/blob/master/DL_LAB2/Documentation/Results/lr%3D0.01/lr0.01(2).png)   
+The accuracy for sample percentage = 0.01 for 1000 steps is given below:   
+![](https://github.com/SSDeepthiKatta/Deep-Learning/blob/master/DL_LAB2/Documentation/Results/lr%3D0.01/0.01acc.png)   
 
 The average accuracy at each 100th step is given below:
+![](https://github.com/SSDeepthiKatta/Deep-Learning/blob/master/DL_LAB2/Documentation/Results/lr%3D0.01/0.01acc-2.png)   
  
-The loss for sample percentage = 0.01 for 1000 steps is given below:
- 
-
-
-The average loss at each step 100th step is below:
- 
- 
+The loss for sample percentage = 0.01 for 1000 steps is given below:   
+![](https://github.com/SSDeepthiKatta/Deep-Learning/blob/master/DL_LAB2/Documentation/Results/lr%3D0.01/0.01loss.png)     
+The average loss at each step 100th step is below:   
+![](https://github.com/SSDeepthiKatta/Deep-Learning/blob/master/DL_LAB2/Documentation/Results/lr%3D0.01/0.01loss-2.png)   
+  
 ## Conclusion
 Performing Text classification on Kaggle Consumer Finance Complaints dataset gives the following conclusions:   
 •	By increasing the sample percentage, the accuracy value increases.   
