@@ -101,7 +101,7 @@ The average loss at each step 100th step is below:
  
  
 ## Conclusion
-Performing Text classification on Kaggle Consumer Finance Complaints dataset gives the following conclusions:
-•	By increasing the sample percentage, the accuracy value increases.
+Performing Text classification on Kaggle Consumer Finance Complaints dataset gives the following conclusions:   
+•	By increasing the sample percentage, the accuracy value increases.   
 •	By increasing the sample percentage, the cross-entropy loss value decreases.
 
