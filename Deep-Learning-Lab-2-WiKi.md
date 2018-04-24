@@ -47,21 +47,33 @@ For executing the tasks given in the lab assignment, advanced version of Python 
   
 ## Evaluation & Discussion  
 The code snippets are provided below evaluating the performance of text classification on Kaggle Consumer Finance Complaint Dataset.   
-CNN model class is created which defines the training model for the text classification. The model is set by initializing input X & Y using place holders.    
+** cnn.py **
+CNN model class is created which defines the training model for the text classification. The model is set by initializing input X & Y using place holders. 
+![](https://github.com/SSDeepthiKatta/Deep-Learning/blob/master/DL_LAB2/Documentation/Code%20Snippets/cnn_1.PNG)   
 A convolution maxpool layer is created for each filter size. Non linearity is applied after the layer is described in the model.   
-  
-Combining all the filters, final predictions are made. Cross-entropy loss is created by taking the difference of actual values and predicted values. Accuracy is calculated using the argmax of all values.
- 
-The import statements are given and defining the parameters using flags Definition.
+![](https://github.com/SSDeepthiKatta/Deep-Learning/blob/master/DL_LAB2/Documentation/Code%20Snippets/cnn_2.PNG)    
+Combining all the filters, final predictions are made. Cross-entropy loss is created by taking the difference of actual values and predicted values. Accuracy is calculated using the argmax of all values.   
+![](https://github.com/SSDeepthiKatta/Deep-Learning/blob/master/DL_LAB2/Documentation/Code%20Snippets/cnn_3.PNG)   
+** train.py **   
+The import statements are given and defining the parameters using flags Definition.   
+![](https://github.com/SSDeepthiKatta/Deep-Learning/blob/master/DL_LAB2/Documentation/Code%20Snippets/train_1.PNG)   
    
-Model is trained by shuffling the data sets and taking the sample indexes from the shuffled data.
+Model is trained by shuffling the data sets and taking the sample indexes from the shuffled data.   
+![](https://github.com/SSDeepthiKatta/Deep-Learning/blob/master/DL_LAB2/Documentation/Code%20Snippets/train_2.PNG)   
  
-Graph sessions is created to get the tensor board workflow and the training procedure is defined by initializing global variable. Optimizer are used for reducing the loss. 
+Graph sessions is created to get the tensor board workflow and the training procedure is defined by initializing global variable. Optimizer are used for reducing the loss.    
+![](https://github.com/SSDeepthiKatta/Deep-Learning/blob/master/DL_LAB2/Documentation/Code%20Snippets/train_3.PNG)   
  
 Accuracy and Loss are given to train and dev sections which give the summary of all accuracies in train section and average is given in dev section. Checkpoints are defined at each step after which takes all the meta data and vocab points.
+![](https://github.com/SSDeepthiKatta/Deep-Learning/blob/master/DL_LAB2/Documentation/Code%20Snippets/train_4.PNG)   
+![](https://github.com/SSDeepthiKatta/Deep-Learning/blob/master/DL_LAB2/Documentation/Code%20Snippets/train_5.PNG)   
+   
+Printing all the steps including the time stamp    
+![](https://github.com/SSDeepthiKatta/Deep-Learning/blob/master/DL_LAB2/Documentation/Code%20Snippets/train_6.PNG) 
 
-Batches are generated for every 100 steps, evaluating at each checkpoint and storing the data at 100th step.
- 
+Batches are generated for every 100 steps, evaluating at each checkpoint and storing the data at 100th step.  
+![](https://github.com/SSDeepthiKatta/Deep-Learning/blob/master/DL_LAB2/Documentation/Code%20Snippets/train_7.PNG)    
+
 ## Results
 Changing the Hyper Parameter Learning Rate i.e; sample percentage in this code gives the results of accuracy and loss of the text classification.
 
