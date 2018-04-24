@@ -3,7 +3,7 @@
 Text classification is the classification of text documents into certain categories using machine learning to automate the tasks which makes whole process fast and efficient. The CNN model i.e.; convolution neural networks gives good classification performance and also establishes a standard baseline for the new text architectures.   
 
 ## Objective     
-The objective behind the lab assignment is to create exposure to machine learning concepts listed below:
+The objective behind the lab assignment is to create exposure to machine learning concepts listed below:   
 •	Text classification    
 •	Convolution Neural Networks   
 •	Generating work flow graph in Tensor Board.   
