@@ -35,8 +35,9 @@ NUM_CHECKPOINTS=5
 NUM_EPOCHS=200   
 NUM_FILTERS=128   
 ## Workflow  
-The workflow for the text classification of Convolution neural networks performed on Customer Finance Complaints Dataset is shown in Tensor Board.   
-
+The workflow for the text classification of Convolution neural networks performed on Customer Finance Complaints Dataset is shown in Tensor Board.     
+![](https://github.com/SSDeepthiKatta/Deep-Learning/blob/master/DL_LAB2/Documentation/Results/tensor%20board.png)   
+  
 ## Dataset  
 The dataset used is Kaggle Consumer Finance Complaint Dataset.   
 The dataset contains of complaints given by everyone represented in rows.   
