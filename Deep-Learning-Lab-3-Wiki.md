@@ -87,11 +87,26 @@ Graph sessions are taken to plot loss and accuracy for 10000 epochs displaying a
 
 # RESULTS:   
 ### RNN   
- 
-### LSTM  
+![](https://github.com/SSDeepthiKatta/Deep-Learning/blob/master/DL_Lab3/Documentation/Results/rnn-google-deploy.png)   
+   
+![](https://github.com/SSDeepthiKatta/Deep-Learning/blob/master/DL_Lab3/Documentation/Results/rnn-acc.png)   
+   
+![](https://github.com/SSDeepthiKatta/Deep-Learning/blob/master/DL_Lab3/Documentation/Results/rnn-loss.png)   
+   
+### LSTM     
+![](https://github.com/SSDeepthiKatta/Deep-Learning/blob/master/DL_Lab3/Documentation/Results/lstm-google-deploy.png)   
+   
+![](https://github.com/SSDeepthiKatta/Deep-Learning/blob/master/DL_Lab3/Documentation/Results/lstm-acc.png)     
 
-### CNN  
- 
+![](https://github.com/SSDeepthiKatta/Deep-Learning/blob/master/DL_Lab3/Documentation/Results/rnn-loss.png)   
+  
+### CNN    
+![](https://github.com/SSDeepthiKatta/Deep-Learning/blob/master/DL_Lab3/Documentation/Results/cnn-deploy.png)   
+  
+![](https://github.com/SSDeepthiKatta/Deep-Learning/blob/master/DL_Lab3/Documentation/Results/cnn-acc.png)   
+   
+![](https://github.com/SSDeepthiKatta/Deep-Learning/blob/master/DL_Lab3/Documentation/Results/cnn-loss.png)   
+
 # CONCLUSION:
 We observe that the text is short and sentimental analysis is less but the text considered is about the company, RNN gives best results. When the text classification is based on the feature detection like giving sentimental analysis example angry, sadness etc CNN gives more accuracy than recurrent networks.
 
