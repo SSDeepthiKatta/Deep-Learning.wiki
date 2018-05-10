@@ -80,10 +80,28 @@ If the given words are present in the dictionary then rest of sentence is printe
 ![](https://github.com/SSDeepthiKatta/Deep-Learning/blob/master/DL_Lab3/Documentation/CodeSnippets/rnn/Capture9.PNG)   
  
 ### CNN   
-Initiate code mu importing required functions. Parameters are defined for the dataset taken to display the results.
- Dataset is split into training and testing data.
+Initiate code mu importing required functions.   
+![](https://github.com/SSDeepthiKatta/Deep-Learning/blob/master/DL_Lab3/Documentation/CodeSnippets/cnn/1.PNG)   
+  
+Parameters are defined for the dataset taken to display the results.   
+![](https://github.com/SSDeepthiKatta/Deep-Learning/blob/master/DL_Lab3/Documentation/CodeSnippets/cnn/Capture2.PNG)   
+   
+![](https://github.com/SSDeepthiKatta/Deep-Learning/blob/master/DL_Lab3/Documentation/CodeSnippets/cnn/Capture3.PNG)  
+  
+![](https://github.com/SSDeepthiKatta/Deep-Learning/blob/master/DL_Lab3/Documentation/CodeSnippets/cnn/Capture4.PNG) 
+  
+Dataset is split into training and testing data. Graph sessions are taken to plot loss and accuracy for 10000 epochs displaying at each 1000 steps.  
+
+![](https://github.com/SSDeepthiKatta/Deep-Learning/blob/master/DL_Lab3/Documentation/CodeSnippets/cnn/Capture5.PNG)   
+  
+![](https://github.com/SSDeepthiKatta/Deep-Learning/blob/master/DL_Lab3/Documentation/CodeSnippets/cnn/Capture6.PNG)   
+  
+![](https://github.com/SSDeepthiKatta/Deep-Learning/blob/master/DL_Lab3/Documentation/CodeSnippets/cnn/Capture7.PNG)   
+  
+![](https://github.com/SSDeepthiKatta/Deep-Learning/blob/master/DL_Lab3/Documentation/CodeSnippets/cnn/Capture8.PNG)   
+   
+![](https://github.com/SSDeepthiKatta/Deep-Learning/blob/master/DL_Lab3/Documentation/CodeSnippets/cnn/Capture9.PNG)   
  
-Graph sessions are taken to plot loss and accuracy for 10000 epochs displaying at each 1000 steps.
 
 # RESULTS:   
 ### RNN   
