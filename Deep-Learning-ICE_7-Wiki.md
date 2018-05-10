@@ -1,10 +1,9 @@
 **TASK1**  
-A Program to create new simple version game for CartPole without considering DQN Agent.
+A Program to create new simple version game for CartPole without considering DQN Agent.    
 Code is given here: [SourceCode](https://github.com/SSDeepthiKatta/Deep-Learning/blob/master/DL_ICE7/SourceCode/DL_ICE7/No-DQN-cartpole.py)   
    
 **Output**  
-The program considers 1000 episodes displaying score at each episode with picture motion beside it.   
-The cartpole moves in the forward direction after each episode.
+The program considers 1000 episodes displaying score at each episode with picture motion beside it. The cartpole moves in the forward direction after each episode.
 ![](https://github.com/SSDeepthiKatta/Deep-Learning/blob/master/DL_ICE7/Screenshots/Cartpool.png)    
 
 **TASK2**   
