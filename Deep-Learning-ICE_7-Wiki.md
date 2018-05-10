@@ -4,6 +4,7 @@ Code is given here: [SourceCode](https://github.com/SSDeepthiKatta/Deep-Learning
    
 **Output**  
 The program considers 1000 episodes displaying score at each episode with picture motion beside it. The cartpole moves in the forward direction after each episode.
+     
 ![](https://github.com/SSDeepthiKatta/Deep-Learning/blob/master/DL_ICE7/Screenshots/Cartpool.png)    
 
 **TASK2**   
@@ -13,6 +14,7 @@ Code is given here: [SourceCode](https://github.com/SSDeepthiKatta/Deep-Learning
 **Output**   
 The program is run for 1000 episode displaying episode score at each step.
 Here the car tries to go up the hill but couldn't climb up, so the score is not displaying giving the failure message.   
+    
 ![](https://github.com/SSDeepthiKatta/Deep-Learning/blob/master/DL_ICE7/Screenshots/Mountain%20Car.png)     
    
 
