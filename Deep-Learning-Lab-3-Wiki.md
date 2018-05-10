@@ -109,4 +109,6 @@ Graph sessions are taken to plot loss and accuracy for 10000 epochs displaying a
 
 # CONCLUSION:
 We observe that the text is short and sentimental analysis is less but the text considered is about the company, RNN gives best results. When the text classification is based on the feature detection like giving sentimental analysis example angry, sadness etc CNN gives more accuracy than recurrent networks.
+- CNN is best suited for Image recognition.
+- RNN & LSTM are best used for Speech and unsegmented recognition.
 
